@@ -1,0 +1,61 @@
+<div class="product-details-container">
+
+  @if(product(); as currentProduct) {
+
+    <div class="product-details">
+
+      <h1>{{ currentProduct.title }}</h1>
+
+      <img [src]="currentProduct.thumbnail">
+
+      <p><strong>Price:</strong> ${{ currentProduct.price }}</p>
+
+      <p><strong>Rating:</strong> {{ currentProduct.rating }}</p>
+
+      <p><strong>Category:</strong> {{ currentProduct.category }}</p>
+
+      <p><strong>Brand:</strong> {{ currentProduct.brand }}</p>
+
+      <p>{{ currentProduct.description }}</p>
+
+    </div>
+
+  }
+
+</div>
+
+
+
+
+
+
+<!-- without signals 
+ 
+<h1>Product Details</h1>
+
+<div *ngIf="!loading && product">
+
+  <h2>{{ product.title }}</h2>
+
+  <img
+    [src]="product.thumbnail"
+    alt="Product Image"
+    width="250">
+
+  <p><strong>Price:</strong> ${{ product.price }}</p>
+
+  <p><strong>Rating:</strong> {{ product.rating }}</p>
+
+  <p><strong>Category:</strong> {{ product.category }}</p>
+
+  <p><strong>Brand:</strong> {{ product.brand }}</p>
+
+  <p><strong>Description:</strong></p>
+
+  <p>{{ product.description }}</p>
+
+</div>
+
+<div *ngIf="loading">
+  Loading product details...
+</div> -->

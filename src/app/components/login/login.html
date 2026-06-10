@@ -1,0 +1,22 @@
+<div class="login-page">
+  <div class="login-container">
+
+    <h2>SmartShop</h2>
+    <p class="subtitle">Sign in to continue</p>
+
+    <input
+      type="text"
+      placeholder="Username"
+      [(ngModel)]="username">
+
+    <input
+      type="password"
+      placeholder="Password"
+      [(ngModel)]="password">
+
+    <button (click)="login()">
+      Login
+    </button>
+
+  </div>
+</div>

@@ -1,0 +1,33 @@
+@if(user(); as currentUser) {
+
+  <div>
+
+    <button (click)="logout()">
+      Logout
+    </button>
+
+  </div>
+
+}
+
+<!-- without signals 
+
+@if (user$ | async; as user) {
+
+  <header class="header">
+
+    <div class="logo">
+      <h2>SmartShop</h2>
+    </div>
+
+    <div class="user-section">
+
+      <button (click)="logout()">
+        Logout
+      </button>
+
+    </div>
+
+  </header>
+
+} -->

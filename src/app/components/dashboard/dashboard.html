@@ -1,0 +1,61 @@
+
+<!-- using signals -->
+<div class="dashboard-container">
+
+  <div class="dashboard-card">
+
+    <h1>Dashboard</h1>
+
+    @if(user(); as currentUser) {
+      <p>Welcome, {{ currentUser.firstName }}</p>
+    }
+
+    <div class="dashboard-links">
+      <a routerLink="/products">Products</a>
+      <a routerLink="/profile">Profile</a>
+    </div>
+
+  </div>
+
+</div>
+
+
+
+
+
+<!-- without signals -->
+<!-- 
+<div class="dashboard-container">
+
+  <div class="welcome-card">
+
+    <h1>Dashboard</h1>
+
+    @if (user$ | async; as user) {
+      <p class="welcome-text">
+        Welcome back, <span>{{ user.firstName }}</span> 
+      </p>
+    }
+
+  </div>
+
+  <div class="menu-grid">
+
+    <a routerLink="/products" class="menu-card">
+      <h3>Products</h3>
+      <p>Browse and manage products</p>
+    </a>
+
+    <a routerLink="/profile" class="menu-card">
+      <h3>Profile</h3>
+      <p>View your account details</p>
+    </a>
+
+  </div>
+
+</div> -->
+
+<!-- // | async - The async pipe subscribes to the user$ observable and provides the latest value (user) to the template.
+  It also handles unsubscribing automatically when the component is destroyed, preventing memory leaks. -->
+  
+  
